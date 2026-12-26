@@ -1,2 +1,5 @@
-# hwp-viewer-releases
-범쌤의 도구함 · HWP 간이 뷰어 | Android APK 파일은 Releases에서 내려받으세요.
+# HWP 간이 뷰어 · 구버전 보관소
+
+**도구함에서 1.0 APK 배포를 종료했습니다.** 기존 릴리스는 보관용입니다. 새로 설치하지 마세요.
+
+개발용 디버깅과 앱 백업을 허용한 구버전입니다. 원본 문서가 다른 위치에서 열리는지 확인한 뒤 [범뷰어 안내](https://toolkit.beomjun88.chatgpt.site/tools/beomviewer/)를 참고하세요. 앱을 지워도 이전 백업이나 공유 파일은 따로 남을 수 있습니다.
